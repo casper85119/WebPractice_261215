@@ -4,6 +4,7 @@ let count = 0;
 
 if(btnPlusOne && counter) {
     btnPlusOne.addEventListener('click', () => {
-        counter.textContent = count += 1;
+        count++;
+        counter.textContent = count;
     });
 }
